@@ -2,6 +2,10 @@
 
 ## An AI-powered investment assistant that helps users understand and compare investment opportunities through natural language questions. It uses Retrieval-Augmented Generation (RAG), vector embeddings, and AI-generated responses to provide relevant investment information, explain risks, and clarify returns, lock-in periods, and exit conditions.
 
+## View Live
+
+* [View Live](https://smartinvestor1-c.vercel.app/assistant)
+
 ## Table of Contents
 
 * [Features](#features)
@@ -35,6 +39,7 @@
 | AI Features | RAG, Embedding, AI API |
 | API Communication | REST APIs, Axios |
 | Routing | React Router |
+| Deployment | Vercel |
 
 ## Project Structure
 
